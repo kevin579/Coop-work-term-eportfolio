@@ -3,9 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Kevin's Resume</title>
 </head>
-<body>
-    
+<body class="bg-gray-100 min-h-screen p-8">
+    <div class="absolute top-4 left-4">
+        <a href="index.html" class="text-gray-600 hover:text-gray-800 text-lg flex items-center">
+            <span class="text-2xl mr-2">&larr;</span> Back to Main
+        </a>
+    </div>
+    <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-lg p-8">
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-800">Kevin Li</h1>
+            <p class="text-xl text-gray-600 mt-2">Software Engineer</p>
+        </header>
+
+        <!-- Contact Information -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 border-b-2 border-gray-300 pb-2 mb-4"></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-gray-700">
+                <div class="flex justify-between">
+                    <span>797 Weatherfield St., London, ON</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>+1 226 973 6161</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>likevi579@gmail.com</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 border-b-2 border-gray-300 pb-2 mb-4">Skills</h2>
+            <ul class="list-disc list-inside text-gray-700 space-y-2">
+                <li>Strong proficiency in HTML5, CSS3, and JavaScript/TypeScript through building multiple web applications with a focus on improving UI and user experience</li>
+                <li>Highly skilled in Node.js and web frameworks (React, Flask), built multiple full-stack websites with dynamic rendering that improved performance and accessibility</li>
+                <li>Experienced with both relational (MySQL) and non-relational database (MongoDB), improving data storage and retrieval efficiency by 30%+ across projects</li>
+                <li>Solid understanding of the Software Development Life Cycle (SDLC) and Agile Development, with experience leading team to work in strict deadline</li>
+                <li>Strong self-starter with excellent analytical, problem solving, and communication skills, developed through several hackathons and teamwork projects</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 border-b-2 border-gray-300 pb-2 mb-4">Education</h2>
+            <div class="mb-4">
+                <h3 class="text-lg font-medium text-gray-800">Honors Bachelor of Science (Co-op), Software Engineering</h3>
+                <div class="flex justify-between">
+                    <p class="text-gray-600">University of Toronto Scarborough</p>
+                    <p class="text-gray-600">Sept. 2024 - Present</p>
+                </div>
+                <p class="text-gray-600">Dean's List - GPA: 3.93/4.0</p>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 border-b-2 border-gray-300 pb-2 mb-4">Experience</h2>
+            <div class="mb-6">
+                <h3 class="text-lg font-medium text-gray-800">Software Engineer</h3>
+                <div class="flex justify-between">
+                    <p class="text-gray-600">Rocket Innovation Studio</p>
+                    <p class="text-gray-600">Jan. 2026 - April 2026</p>
+                </div>
+                <ul class="list-disc list-inside mt-2 text-gray-700">
+                    <li>Supported the development of a web application using Next.js, PostgresSQL, Redis, contributing to both front-end and back-end components</li>
+                    <li>Integrated LLM into the project, assured over 93% accuracy and < 3000ms average response time, significantly increased UX.</li>
+                    <li>Collaborated under Agile development method to design, test, and deliver work, demonstrating adaptability and strong teamwork skills</li>
+                </ul>
+            </div>
+            <div class="mb-6">
+                <h3 class="text-lg font-medium text-gray-800">Project Lead for University Website Development</h3>
+                <div class="flex justify-between">
+                    <p class="text-gray-600">University of Toronto Scarborough</p>
+                    <p class="text-gray-600">Sept. 2024 – April 2025</p>
+                </div>
+                <ul class="list-disc list-inside mt-2 text-gray-700">
+                    <li>Led a team of 8 developers to deliver a full-stack web application, focusing on front-end UI development and interactive features with JavaScript</li>
+                    <li>Architected and implemented a Flask/Python backend with RESTful APIs, integrating Jinja2 templating engine for dynamic content rendering</li>
+                    <li>Designed and implemented a scalable MySQL database architecture, improving maintainability and enabling efficient data storage by over 70%</li>
+                </ul>
+            </div>
+            
+        </section>
+
+        <!-- Projects -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 border-b-2 border-gray-300 pb-2 mb-4">Projects</h2>
+            <div class="mb-4">
+                <div class="flex justify-between">
+                    <h3 class="text-lg font-medium text-gray-800">Backend Management System</h3>
+                    <p class="text-gray-600">July 2025 – Sept. 2025</p>
+                </div>
+                <ul class="list-disc list-inside mt-2 text-gray-700">
+                    <li>Designed and implemented a single-page application with React, Node.js, and TypeScript, ensuring smooth cross-component communication</li>
+                    <li>Integrated Google reCAPTCHA, Bootstrap, and Redux to enhance security, UI performance, and development speed, aligning with industry practices.</li>
+                    <li>Applied industry-standard structure, organization, and documentation to streamline collaboration, ensuring maintainability and scalability</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Back to Home -->
+        <div class="text-center mt-8">
+            <a href="index.html" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Back to Home</a>
+        </div>
+    </div>
 </body>
 </html>
